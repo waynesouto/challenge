@@ -1,0 +1,10 @@
+**/.env
+
+**/node_modules
+**/.serverless
+
+**/package-lock.json
+**/yarn.lock
+**/.vscode
+
+**/dist
